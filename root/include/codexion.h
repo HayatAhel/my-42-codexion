@@ -6,13 +6,14 @@
 /*   By: hahel <hayat.ahel@learner.42.tech>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 15:57:13 by hahel             #+#    #+#             */
-/*   Updated: 2026/12/02 15:19:26 by hahel            ###   ########.fr       */
+/*   Updated: 2026/12/09 20:37:10 by hahel            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef CODEXION_H
 # define CODEXION_H
 
+# include <errno.h>
 # include <limits.h>
 # include <pthread.h>
 # include <stdbool.h>
@@ -133,5 +134,8 @@ const t_request		*heap_peek(const t_heap *heap);
 t_request			*heap_pop(t_heap *heap, t_scheduler scheduler);
 bool				format_log(t_log_buffer *buffer, int64_t timestamp_ms,
 						int coder_id, const char *message);
+bool				log_state(t_coder *coder, int64_t now_us,
+						const char *message);
+bool				log_burnout(t_coder *coder, int64_t now_us);
 
 #endif
