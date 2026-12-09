@@ -6,12 +6,11 @@
 /*   By: hahel <hayat.ahel@learner.42.tech>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 17:06:51 by hahel             #+#    #+#             */
-/*   Updated: 2026/12/09 20:36:30 by hahel            ###   ########.fr       */
+/*   Updated: 2026/12/09 20:38:16 by hahel            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../include/codexion.h"
-#include <pthread.h>
 
 static bool	write_line(const char *data, size_t length)
 {
